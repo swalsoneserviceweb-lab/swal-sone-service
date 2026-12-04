@@ -1,0 +1,56 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#07172f">
+  <meta name="description" content="Swal-Sone-Service — Event Management, Race Timing and Results.">
+  <title>Swal-Sone-Service | Event Management & Race Timing</title>
+  <link rel="icon" href="assets/logo.webp">
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+  <div class="ambient ambient-one"></div><div class="ambient ambient-two"></div>
+  <header class="site-header">
+    <a class="brand" href="#home"><img src="assets/logo.webp" alt="Swal-Sone-Service logo"><span>SWAL-SONE <b>SERVICE</b></span></a>
+    <button class="menu-toggle" aria-label="Toggle navigation" aria-expanded="false">☰</button>
+    <nav class="nav">
+      <a href="#home" class="active">Home</a><a href="#registration">Event Registration</a><a href="#results">Results</a><a href="#contact">Contact Us</a>
+    </nav>
+  </header>
+  <main>
+    <section class="hero" id="home">
+      <div class="hero-glow"></div><div class="hero-copy">
+        <p class="eyebrow"><span></span> EVENT MANAGEMENT · RACE TIMING · RESULTS</p>
+        <h1>Every Event.<br><em>Every Moment.</em><br>Precisely Timed.</h1>
+        <p class="hero-lead">Professional event services, reliable race timing and memorable experiences — powered by Swal-Sone-Service.</p>
+        <div class="hero-actions"><a class="btn btn-gold" href="#events">Explore Events <span>↗</span></a><a class="text-link" href="#contact">Work with us <span>→</span></a></div>
+      </div>
+      <div class="hero-art" aria-hidden="true"><div class="orbit orbit-a"></div><div class="orbit orbit-b"></div><div class="hero-monogram">S<span>S</span></div><div class="hero-caption">PRECISION IN EVERY SECOND</div></div>
+      <div class="hero-bottom"><span>01 / EVENTS</span><span>DESIGNED FOR PERFORMANCE</span><span>SCROLL TO EXPLORE ↓</span></div>
+    </section>
+    <section class="section" id="events">
+      <div class="section-heading"><div><p class="eyebrow">WHAT'S NEXT</p><h2>Upcoming <em>Events</em></h2></div><p>Discover the next experiences organized and supported by our team.</p></div>
+      <div class="card-grid" id="upcoming-events"></div>
+    </section>
+    <section class="section past-section">
+      <div class="section-heading"><div><p class="eyebrow">OUR JOURNEY</p><h2>Past <em>Events</em></h2></div><p>A look back at the events we've helped bring to life.</p></div>
+      <div class="card-grid" id="past-events"></div>
+    </section>
+    <section class="section registration-section" id="registration">
+      <div class="section-heading"><div><p class="eyebrow">JOIN THE EXPERIENCE</p><h2>Event <em>Registration</em></h2></div><p>Find an event and follow its registration link to take part.</p></div>
+      <div class="card-grid" id="registration-list"></div>
+    </section>
+    <section class="section results-section" id="results">
+      <div class="section-heading"><div><p class="eyebrow">RACE DAY. VERIFIED RESULTS.</p><h2>Event <em>Results</em></h2></div><p>Browse published results from events organized or supported by Swal-Sone-Service.</p></div>
+      <div class="results-list" id="results-list"></div>
+    </section>
+    <section class="contact-section" id="contact">
+      <div><p class="eyebrow">LET'S MAKE IT HAPPEN</p><h2>Have an event<br>in <em>mind?</em></h2></div>
+      <div class="contact-right"><p>Get in touch with Swal-Sone-Service for event management, race timing and result services.</p><a class="btn btn-gold" id="contact-email" href="mailto:YOUR_EMAIL@example.com">Contact Us <span>↗</span></a><small>Replace the contact email in <code>js/config.js</code>.</small></div>
+    </section>
+  </main>
+  <footer><a class="footer-brand" href="#home">SWAL-SONE <b>SERVICE</b></a><span>© <span id="year"></span> Swal-Sone-Service. All Rights Reserved.</span><a href="#home">Back to top ↑</a></footer>
+  <script src="js/config.js"></script><script src="js/main.js"></script>
+</body>
+</html>
