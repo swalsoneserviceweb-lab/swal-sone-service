@@ -9,6 +9,13 @@ window.SWALSONE_CONFIG = {
       status: "upcoming",
       url: "https://eventhostactiverunner-web.github.io/newyear-eve-run-yangon-2026/index.html",
       description: "Join the New Year Eve Run in Yangon."
+    },
+    {
+      title: "Hpa-An Challenge Run 2027",
+      location: "Hpa-An, Myanmar",
+      status: "upcoming",
+      url: "https://eventplus.com.mm/events/hpa-an-challenge-run-2027",
+      description: "Discover the Hpa-An Challenge Run 2027."
     }
   ],
   registrations: [
