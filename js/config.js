@@ -16,6 +16,27 @@ window.SWALSONE_CONFIG = {
       status: "upcoming",
       url: "https://eventplus.com.mm/events/hpa-an-challenge-run-2027",
       description: "Discover the Hpa-An Challenge Run 2027."
+    },
+    {
+      title: "Physiotherapy Register List",
+      location: "Myanmar",
+      status: "past",
+      url: "https://swalsoneservice-bit.github.io/Physiotherapy-Register-List/",
+      description: "Past project and registration list."
+    },
+    {
+      title: "Bagan Marathon 2026",
+      location: "Bagan, Myanmar",
+      status: "past",
+      url: "https://runderfulmyanmar-dotcom.github.io/bagan-marathon-2026/",
+      description: "Past marathon event website."
+    },
+    {
+      title: "Bagan Marathon 2026 Dinner",
+      location: "Bagan, Myanmar",
+      status: "past",
+      url: "https://swalsoneservice-bit.github.io/bagan-marathon-2026-dinner/",
+      description: "Past marathon dinner website."
     }
   ],
   registrations: [
