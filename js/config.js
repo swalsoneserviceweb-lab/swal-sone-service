@@ -2,8 +2,14 @@
 window.SWALSONE_CONFIG = {
   email: "swalsoneservice@gmail.com",
   events: [
-    // Example:
-    // { title: "Bagan Marathon 2027", date: "2027-11-21", location: "Bagan, Myanmar", status: "upcoming", registrationUrl: "https://example.com/register", description: "Join the next running experience." }
+    {
+      title: "New Year Eve Run Yangon 2026",
+      date: "2026-12-31",
+      location: "Yangon, Myanmar",
+      status: "upcoming",
+      url: "https://eventhostactiverunner-web.github.io/newyear-eve-run-yangon-2026/index.html",
+      description: "Join the New Year Eve Run in Yangon."
+    }
   ],
   registrations: [
     // { title: "Bagan Marathon 2027", date: "Registration closes: 2027-10-31", location: "Bagan, Myanmar", url: "https://example.com/register", status: "Open" }
