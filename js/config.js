@@ -44,14 +44,14 @@ window.SWALSONE_CONFIG = {
   ],
   results: [
     {
-      title: "Marathon Results",
+      title: "Bagan Marathon 2025 Result",
       url: "https://swalsoneservice-bit.github.io/marathon-results/",
-      note: "Official marathon race results"
+      note: "Official Bagan Marathon 2025 race results"
     },
     {
-      title: "Fun Run 2026 Results",
+      title: "Physiotherapy Fun Run 2026 Result",
       url: "https://swalsoneservice-bit.github.io/funrun2026/",
-      note: "Official Fun Run 2026 results"
+      note: "Official Physiotherapy Fun Run 2026 results"
     }
   ]
 };
