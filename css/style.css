@@ -33,3 +33,5 @@
 }
 @media(prefers-reduced-motion:reduce){.site-header .nav a:before{animation:none!important}}
 
+.contact-address{display:inline-block;margin:8px 0 22px;color:#e8c66f;font-size:clamp(16px,2vw,20px);font-weight:700;letter-spacing:.2px;text-decoration:none;border-bottom:1px solid rgba(232,198,111,.45);padding-bottom:6px;overflow-wrap:anywhere;transition:color .25s ease,border-color .25s ease}
+.contact-address:hover{color:#fff;border-color:#fff}
