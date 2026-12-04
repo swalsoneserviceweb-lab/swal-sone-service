@@ -12,10 +12,12 @@ window.SWALSONE_CONFIG = {
     },
     {
       title: "Hpa-An Challenge Run 2027",
-      location: "Hpa-An, Myanmar",
+      date: "2027-01-24",
+      time: "05:00 AM",
+      location: "Lumbini Budhha Garden, Hpa-An Township, Hpa-An District, Kayin State, 10311, Myanmar",
       status: "upcoming",
       url: "https://eventplus.com.mm/events/hpa-an-challenge-run-2027",
-      description: "Discover the Hpa-An Challenge Run 2027."
+      description: "Hpa-An Challenge Run 2027."
     },
     {
       title: "Physiotherapy Register List",
