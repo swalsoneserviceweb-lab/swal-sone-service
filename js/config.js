@@ -43,6 +43,15 @@ window.SWALSONE_CONFIG = {
     // { title: "Bagan Marathon 2027", date: "Registration closes: 2027-10-31", location: "Bagan, Myanmar", url: "https://example.com/register", status: "Open" }
   ],
   results: [
-    // { title: "Bagan Marathon 2026 Results", date: "2026-11-22", url: "https://example.com/results", note: "Official race results" }
+    {
+      title: "Marathon Results",
+      url: "https://swalsoneservice-bit.github.io/marathon-results/",
+      note: "Official marathon race results"
+    },
+    {
+      title: "Fun Run 2026 Results",
+      url: "https://swalsoneservice-bit.github.io/funrun2026/",
+      note: "Official Fun Run 2026 results"
+    }
   ]
 };
