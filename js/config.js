@@ -1,6 +1,6 @@
 // Edit this file to customize your public website.
 window.SWALSONE_CONFIG = {
-  email: "YOUR_EMAIL@example.com",
+  email: "swalsoneservice@gmail.com",
   events: [
     // Example:
     // { title: "Bagan Marathon 2027", date: "2027-11-21", location: "Bagan, Myanmar", status: "upcoming", registrationUrl: "https://example.com/register", description: "Join the next running experience." }
