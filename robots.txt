@@ -1,4 +1,4 @@
 User-agent: *
 Allow: /
 
-Sitemap: https://swalsoneserviceweb-lab.github.io/swal-sone-service/sitemap.xml
+Sitemap: https://swal-sone-service.com/sitemap.xml
