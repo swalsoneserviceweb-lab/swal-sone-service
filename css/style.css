@@ -36,39 +36,8 @@
 .contact-address{display:inline-block;margin:8px 0 22px;color:#e8c66f;font-size:clamp(16px,2vw,20px);font-weight:700;letter-spacing:.2px;text-decoration:none;border-bottom:1px solid rgba(232,198,111,.45);padding-bottom:6px;overflow-wrap:anywhere;transition:color .25s ease,border-color .25s ease}
 .contact-address:hover{color:#fff;border-color:#fff}
 
-/* Festive Christmas tree with softly twinkling lights in the home hero */
-.hero-art{isolation:isolate}
-.christmas-tree{position:absolute;z-index:4;right:1%;bottom:34px;width:112px;height:190px;filter:drop-shadow(0 8px 18px rgba(0,0,0,.25));pointer-events:none}
-.tree-star{position:absolute;top:0;left:48px;color:#f7d978;font-size:24px;text-shadow:0 0 8px #ffd95e,0 0 20px #ffd95e;animation:treeStarGlow 2s ease-in-out infinite alternate}
-.tree-layer{position:absolute;left:50%;transform:translateX(-50%);width:0;height:0;border-left:var(--tree-half) solid transparent;border-right:var(--tree-half) solid transparent;border-bottom:var(--tree-height) solid #17634f;filter:drop-shadow(0 2px 2px rgba(0,0,0,.16))}
-.tree-layer-one{--tree-half:27px;--tree-height:55px;top:22px;border-bottom-color:#24785c}
-.tree-layer-two{--tree-half:42px;--tree-height:72px;top:52px;border-bottom-color:#1b6b50}
-.tree-layer-three{--tree-half:56px;--tree-height:88px;top:83px;border-bottom-color:#14563f}
-.tree-trunk{position:absolute;left:49px;bottom:0;width:15px;height:28px;border-radius:2px;background:linear-gradient(90deg,#704322,#b47a42,#704322)}
-.tree-light{position:absolute;width:8px;height:8px;border-radius:50%;background:var(--bulb);box-shadow:0 0 6px 2px var(--bulb);animation:treeTwinkle var(--twinkle,1.5s) ease-in-out infinite alternate;animation-delay:var(--delay,0s)}
-.light-1{--bulb:#ff5268;--delay:.1s;top:48px;left:53px}.light-2{--bulb:#ffe16b;--delay:.8s;top:76px;left:36px}.light-3{--bulb:#62d9ff;--delay:.4s;top:83px;left:70px}.light-4{--bulb:#ff8bdb;--delay:1.1s;top:105px;left:22px}.light-5{--bulb:#ffe16b;--delay:.2s;top:113px;left:53px}.light-6{--bulb:#68f0a4;--delay:.7s;top:119px;left:86px}.light-7{--bulb:#ff5268;--delay:1.3s;top:143px;left:39px}.light-8{--bulb:#62d9ff;--delay:.5s;top:151px;left:69px}.light-9{--bulb:#ffe16b;--delay:1s;top:133px;left:58px}
-@keyframes treeTwinkle{from{opacity:.35;transform:scale(.72);filter:brightness(.8)}to{opacity:1;transform:scale(1.2);filter:brightness(1.5)}}
-@keyframes treeStarGlow{from{opacity:.75;transform:scale(.9)}to{opacity:1;transform:scale(1.13)}}
-@media(max-width:800px){.christmas-tree{width:78px;height:140px;right:-2%;bottom:4px;transform:scale(.78);transform-origin:bottom right}.tree-star{left:34px}.tree-layer-one{--tree-half:22px;--tree-height:43px;top:22px}.tree-layer-two{--tree-half:34px;--tree-height:56px;top:47px}.tree-layer-three{--tree-half:45px;--tree-height:69px;top:69px}.tree-trunk{left:33px;height:21px;width:12px}.light-1{top:42px;left:39px}.light-2{top:65px;left:23px}.light-3{top:71px;left:51px}.light-4{top:88px;left:12px}.light-5{top:94px;left:36px}.light-6{top:99px;left:62px}.light-7{top:115px;left:24px}.light-8{top:120px;left:50px}.light-9{top:106px;left:41px}}
-@media(prefers-reduced-motion:reduce){.tree-light,.tree-star{animation:none!important;opacity:1}}
 
-
-/* Christmas centerpiece + festive music control */
-.christmas-tree{
-  left:50%;right:auto;bottom:36px;
-  width:150px;height:250px;
-  transform:translateX(-50%) scale(1.12);
-  transform-origin:bottom center;
-  z-index:6;
-}
-.tree-star{left:64px;top:-2px;font-size:30px}
-.tree-layer-one{--tree-half:36px;--tree-height:70px;top:27px}
-.tree-layer-two{--tree-half:54px;--tree-height:94px;top:65px}
-.tree-layer-three{--tree-half:72px;--tree-height:116px;top:105px}
-.tree-trunk{left:67px;width:17px;height:34px}
-.light-1{top:59px;left:70px}.light-2{top:91px;left:46px}.light-3{top:99px;left:94px}
-.light-4{top:130px;left:27px}.light-5{top:139px;left:67px}.light-6{top:147px;left:112px}
-.light-7{top:177px;left:48px}.light-8{top:187px;left:91px}.light-9{top:161px;left:76px}
+/* Christmas music control (tree removed) */
 .christmas-music-toggle{
   position:absolute;z-index:8;right:9%;bottom:68px;
   border:1px solid rgba(232,198,111,.65);border-radius:999px;
@@ -80,21 +49,9 @@
 }
 .christmas-music-toggle:hover{background:rgba(200,163,75,.2);transform:translateY(-2px)}
 @media(max-width:800px){
-  .christmas-tree{
-    left:50%;right:auto;bottom:8px;
-    transform:translateX(-50%) scale(.82);
-    transform-origin:bottom center;
-  }
   .christmas-music-toggle{
     right:50%;bottom:14px;transform:translateX(50%);
     white-space:nowrap;padding:10px 15px;
   }
   .christmas-music-toggle:hover{transform:translateX(50%) translateY(-2px)}
-  .hero-bottom{bottom:20px}
 }
-
-
-/* Keep the original SS hero brand mark visible above the centered tree */
-.hero-monogram{position:relative;z-index:7;pointer-events:none}
-.hero-monogram span{z-index:1}
-.christmas-tree{z-index:6}
