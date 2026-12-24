@@ -92,3 +92,9 @@
   .christmas-music-toggle:hover{transform:translateX(50%) translateY(-2px)}
   .hero-bottom{bottom:20px}
 }
+
+
+/* Keep the original SS hero brand mark visible above the centered tree */
+.hero-monogram{position:relative;z-index:7;pointer-events:none}
+.hero-monogram span{z-index:1}
+.christmas-tree{z-index:6}
