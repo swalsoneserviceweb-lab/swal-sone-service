@@ -1,0 +1,34 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="630" viewBox="0 0 1200 630">
+<defs>
+ <linearGradient id="sky" x2="0" y2="1"><stop stop-color="#eaf6ff"/><stop offset=".62" stop-color="#ffe4a8"/><stop offset="1" stop-color="#f5a64c"/></linearGradient>
+ <linearGradient id="road" x2="0" y2="1"><stop stop-color="#596b7b"/><stop offset="1" stop-color="#172f59"/></linearGradient>
+ <linearGradient id="blue" x2="1" y2="1"><stop stop-color="#1266d8"/><stop offset="1" stop-color="#082b75"/></linearGradient>
+</defs>
+<rect width="1200" height="630" fill="url(#sky)"/>
+<circle cx="1000" cy="150" r="82" fill="#fff3c9" opacity=".8"/>
+<path d="M0 360 Q180 290 360 360 T720 350 T1200 330 V470 H0Z" fill="#d5b77c" opacity=".65"/>
+<path d="M0 490 L1200 410 L1200 630 H0Z" fill="url(#road)"/>
+<path d="M0 490 L1200 410" stroke="#fff" stroke-width="5" opacity=".5"/>
+<g fill="#b77b2c" stroke="#94601f" stroke-width="3" transform="translate(940 175)">
+ <path d="M-48 135 L0 -55 L48 135Z"/><path d="M-62 135 H62 L50 150 H-50Z"/><path d="M-38 92 H38 L29 104 H-29Z"/><path d="M-26 45 H26 L19 57 H-19Z"/><path d="M0 -82 L8 -55 H-8Z"/>
+</g>
+<g fill="#0b367e" font-family="Arial,Helvetica,sans-serif">
+ <text x="64" y="78" font-size="27" font-weight="700">SWAL-SONE-SERVICE</text>
+ <text x="64" y="111" font-size="17" letter-spacing="3">RUN • SHARE • ENJOY</text>
+ <text x="58" y="252" font-size="94" font-weight="900" font-style="italic">Running</text>
+ <text x="58" y="345" font-size="104" font-weight="900" font-style="italic" fill="#1266d8">TIPS</text>
+ <text x="65" y="393" font-size="29" font-weight="700">for a Healthier &amp; Happier You</text>
+</g>
+<g transform="translate(770 300)" fill="#092f73">
+ <circle cx="0" cy="-45" r="22"/><path d="M-15 -20 L20 -6 L46 45 L24 53 L4 13 L-9 55 L-39 55 L-24 3 L-52 34 L-69 19 L-32 -28Z"/>
+ <path d="M12 -8 L53 -44 L67 -30 L31 10Z"/>
+</g>
+<g transform="translate(65 450)" font-family="Arial,Helvetica,sans-serif" font-weight="700" fill="#092f73">
+ <circle cx="28" cy="20" r="27" fill="#f23d61"/><text x="28" y="29" text-anchor="middle" font-size="25" fill="white">↗</text><text x="70" y="28" font-size="21">TRAINING TIPS</text>
+ <circle cx="325" cy="20" r="27" fill="#20a34a"/><text x="325" y="29" text-anchor="middle" font-size="25" fill="white">♥</text><text x="367" y="28" font-size="21">HEALTH ADVICE</text>
+ <circle cx="650" cy="20" r="27" fill="#1687df"/><text x="650" y="29" text-anchor="middle" font-size="25" fill="white">＋</text><text x="692" y="28" font-size="21">NUTRITION TIPS</text>
+</g>
+<rect x="0" y="550" width="1200" height="80" fill="url(#blue)"/>
+<text x="60" y="601" fill="white" font-family="Arial,Helvetica,sans-serif" font-size="29" font-weight="700">Run Healthy, Live Happy!</text>
+<text x="1140" y="598" text-anchor="end" fill="white" font-family="Arial,Helvetica,sans-serif" font-size="21">swal-sone-service.com</text>
+</svg>
