@@ -66,7 +66,7 @@
 .logo-marquee:hover .logo-marquee-track{animation-play-state:paused}
 .logo-marquee-item{flex:0 0 auto;width:190px;height:76px;display:flex;align-items:center;justify-content:center;padding:9px 18px;border:1px solid rgba(255,255,255,.2);border-radius:17px;background:linear-gradient(135deg,rgba(255,255,255,.2),rgba(255,255,255,.07));box-shadow:inset 0 1px 0 rgba(255,255,255,.25),0 6px 18px rgba(0,0,0,.12)}
 .logo-marquee-item img{display:block;max-width:100%;max-height:58px;width:auto;height:auto;object-fit:contain;filter:drop-shadow(0 3px 8px rgba(0,0,0,.18))}
-@keyframes logoMarqueeTravel{from{transform:translateX(0)}to{transform:translateX(-50%)}}
+@keyframes logoMarqueeTravel{from{transform:translateX(-50%)}to{transform:translateX(0)}}
 #results>.logo-marquee{margin:0 auto 42px}
 @media(max-width:800px){.logo-marquee{width:90%;height:86px;margin:14px auto 0;border-radius:18px}.logo-marquee-track{gap:14px;animation-duration:19s}.logo-marquee-item{width:150px;height:62px;padding:7px 13px;border-radius:14px}.logo-marquee-item img{max-height:47px}.logo-marquee:before,.logo-marquee:after{width:35px}#results>.logo-marquee{margin-bottom:30px}}
 @media(prefers-reduced-motion:reduce){.logo-marquee{overflow-x:auto}.logo-marquee-track{animation:none!important}}
