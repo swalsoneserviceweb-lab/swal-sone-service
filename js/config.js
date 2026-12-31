@@ -3,12 +3,12 @@ window.SWALSONE_CONFIG = {
   email: "swalsoneservice@gmail.com",
   events: [
     {
-      title: "New Year Eve Run Yangon 2026",
+      title: "New Year's Eve Run Yangon 2026",
       date: "2026-12-31",
       location: "Yangon, Myanmar",
       status: "past",
       url: "https://eventhostactiverunner-web.github.io/newyear-eve-run-yangon-2026/index.html",
-      description: "Join the New Year Eve Run in Yangon."
+      description: "Join the New Year's Eve Run in Yangon."
     },
     {
       title: "Hpa-An Challenge Run 2027",
@@ -46,10 +46,10 @@ window.SWALSONE_CONFIG = {
   ],
   results: [
     {
-      title: "New Year Eve Run Yangon 2026 Result",
+      title: "New Year's Eve Run Yangon 2026 Result",
       date: "2026-12-31",
       url: "https://eventhostactiverunner-web.github.io/newyear-eve-run-yangon-2026/official-results.html",
-      note: "Official race results for New Year Eve Run Yangon 2026"
+      note: "Official race results for New Year's Eve Run Yangon 2026"
     },
     {
       title: "Bagan Marathon 2025 Result",
