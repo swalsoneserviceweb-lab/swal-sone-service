@@ -46,6 +46,12 @@ window.SWALSONE_CONFIG = {
   ],
   results: [
     {
+      title: "New Year Eve Run Yangon 2026 Result",
+      date: "2026-12-31",
+      url: "https://eventhostactiverunner-web.github.io/newyear-eve-run-yangon-2026/official-results.html",
+      note: "Official race results for New Year Eve Run Yangon 2026"
+    },
+    {
       title: "Bagan Marathon 2025 Result",
       url: "https://swalsoneservice-bit.github.io/marathon-results/",
       note: "Official Bagan Marathon 2025 race results"
