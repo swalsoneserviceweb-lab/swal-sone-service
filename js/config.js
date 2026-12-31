@@ -6,7 +6,7 @@ window.SWALSONE_CONFIG = {
       title: "New Year Eve Run Yangon 2026",
       date: "2026-12-31",
       location: "Yangon, Myanmar",
-      status: "upcoming",
+      status: "past",
       url: "https://eventhostactiverunner-web.github.io/newyear-eve-run-yangon-2026/index.html",
       description: "Join the New Year Eve Run in Yangon."
     },
